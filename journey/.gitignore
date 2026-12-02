@@ -1,0 +1,26 @@
+# Secrets
+.env
+.env.*
+*.pem
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+.ipynb_checkpoints/
+
+# Node
+node_modules/
+
+# Models and data (keep large files out of git)
+*.safetensors
+*.gguf
+*.bin
+*.pt
+data/raw/
+checkpoints/
+wandb/
+
+# OS
+.DS_Store
