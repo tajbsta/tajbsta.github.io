@@ -11,7 +11,7 @@ PROGRESS = ROOT / "PROGRESS.md"
 README = ROOT / "README.md"
 START, END = "<!-- progress:start -->", "<!-- progress:end -->"
 
-ITEM = re.compile(r"^- \[( |x|X)\] \*\*(W\d+|SHIP-\d+|PRACTICE)\*\*")
+ITEM = re.compile(r"^- \[( |x|X)\] \*\*(W\d+|SHIP-\d+|PRACTICE|PREP)\*\*")
 
 
 def bar(done: int, total: int, width: int = 20) -> str:

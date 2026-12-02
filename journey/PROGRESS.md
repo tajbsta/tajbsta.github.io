@@ -6,6 +6,14 @@ The Action commits that README change back to `main`, so run `git pull --rebase`
 
 Format for each week: `W## · build — metric: <the number you measured> — link`
 
+## Week 0 — Foundations
+
+- [ ] **PREP** · Day 1: AI Fluency (first half) + `day1_first_call.py` — metric: distinct answers at temp 1.0 vs 0.0: _ — [notes](phases/00-foundations/)
+- [ ] **PREP** · Day 2: AI Fluency certificate + delegation list
+- [ ] **PREP** · Days 3–4: Prompt engineering tutorial, all chapters — metric: _
+- [ ] **PREP** · Days 5–6: Building with the Claude API certificate
+- [ ] **PREP** · Day 7: Introduction to MCP; example server running locally
+
 ## Phase 1 — Agentic AI engineering
 
 - [ ] **W01** · Bare agent loop on the raw Claude API (3 tools, max-step guard) — metric: _ — [notes](phases/01-agentic-ai/)

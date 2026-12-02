@@ -16,6 +16,7 @@ A public, 26-week build log of moving from software engineering into AI engineer
 
 | Section | Progress | Done |
 | --- | --- | --- |
+| Week 0 — Foundations | `░░░░░░░░░░░░░░░░░░░░` | 0/5 |
 | Phase 1 — Agentic AI engineering | `░░░░░░░░░░░░░░░░░░░░` | 0/7 |
 | Phase 2 — Evals and reliability | `░░░░░░░░░░░░░░░░░░░░` | 0/5 |
 | Phase 3 — AI infrastructure and inference | `░░░░░░░░░░░░░░░░░░░░` | 0/7 |
@@ -35,6 +36,7 @@ flowchart LR
 
 | Phase | What ships | Status | Write-up |
 | --- | --- | --- | --- |
+| [0 · Foundations (warm-up week)](phases/00-foundations/) | Anthropic Academy courses + first measured API calls | In progress | — |
 | [1 · Agentic AI engineering](phases/01-agentic-ai/) | Course agent v2 with MCP tools and failure handling | Planned | — |
 | [2 · Evals and reliability](phases/02-evals/) | Open-source eval harness + course-agent eval report | Planned | — |
 | [3 · AI infrastructure and inference](phases/03-inference-infra/) | Inference Benchmark Dashboard | Planned | — |
